@@ -59,7 +59,7 @@ export function Hero() {
             transition={{ duration: 0.5 }}
             className="font-mono text-sm text-muted"
           >
-            <span className="text-signal">$</span> whoami
+            whoami
           </motion.p>
 
           <motion.h1

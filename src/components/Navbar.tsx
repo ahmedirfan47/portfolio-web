@@ -48,9 +48,8 @@ export function Navbar({ theme, toggle }: { theme: string; toggle: () => void })
       )}
     >
       <nav className="container-c flex h-16 items-center justify-between">
-        <button onClick={() => go('top')} className="flex items-center gap-2 font-mono text-sm font-semibold">
-          <span className="grid h-8 w-8 place-items-center rounded-lg border border-signal/40 text-signal">ai</span>
-          <span className="hidden sm:inline">ahmed<span className="text-signal">.</span>irfan</span>
+        <button onClick={() => go('top')} className="font-mono text-base font-semibold">
+          ahmed<span className="text-signal">.</span>irfan
         </button>
 
         <div className="hidden items-center gap-1 md:flex">
