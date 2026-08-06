@@ -35,7 +35,14 @@
 
 * { border-color: rgb(var(--line)); }
 
-html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+/* Prevent any accidental horizontal scroll on mobile.
+   `clip` (not `hidden`) keeps position: sticky working. */
+html { scroll-behavior: smooth; scroll-padding-top: 84px; overflow-x: clip; }
+body { overflow-x: clip; }
+
+/* Media never overflows its container */
+img, svg, video, canvas { max-width: 100%; }
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; }
@@ -44,6 +51,7 @@ html { scroll-behavior: smooth; scroll-padding-top: 84px; }
 body {
   @apply bg-paper text-ink font-sans antialiased;
   font-feature-settings: "cv02","cv03","cv04","cv11";
+  -webkit-tap-highlight-color: transparent;
 }
 
 ::selection { background: rgb(var(--signal) / 0.22); }

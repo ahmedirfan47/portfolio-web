@@ -5,7 +5,7 @@ import type { TimelineEntry } from '@/types/content'
 // ============================================================
 
 export const timeline: TimelineEntry[] = [
-  { year: '2027', kind: 'Education', title: 'BS Artificial Intelligence (expected)', detail: 'University of Management and Technology (UMT), Lahore.' },
+  { year: '2027', kind: 'Education', title: 'BS Artificial Intelligence ', detail: 'University of Management and Technology (UMT), Lahore.' },
   { year: '2026', kind: 'Internship', title: 'Agentic AI Intern', detail: 'Zeeoutsourcing UK — building LLM-powered business automation (Jul–Sep 2026).' },
   { year: '2026', kind: 'Certification', title: 'Data & Analytics certifications', detail: 'Microsoft, HP LIFE and Google Analytics.' },
   { year: '2026', kind: 'Milestone', title: 'IEEE Member', detail: 'Joined IEEE (April 2026).' },

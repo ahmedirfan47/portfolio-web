@@ -26,6 +26,15 @@ export function Navbar({ theme, toggle }: { theme: string; toggle: () => void })
     return () => window.removeEventListener('scroll', onScroll)
   }, [])
 
+  // Close the mobile menu automatically once we hit the desktop breakpoint.
+  useEffect(() => {
+    const onResize = () => {
+      if (window.innerWidth >= 768) setOpen(false)
+    }
+    window.addEventListener('resize', onResize)
+    return () => window.removeEventListener('resize', onResize)
+  }, [])
+
   const go = (id: string) => {
     setOpen(false)
     scrollTo(id)
@@ -35,7 +44,7 @@ export function Navbar({ theme, toggle }: { theme: string; toggle: () => void })
     <header
       className={cn(
         'fixed inset-x-0 top-0 z-50 transition-all duration-300',
-        scrolled ? 'border-b bg-paper/80 backdrop-blur-md' : 'border-b border-transparent',
+        scrolled || open ? 'border-b bg-paper/80 backdrop-blur-md' : 'border-b border-transparent',
       )}
     >
       <nav className="container-c flex h-16 items-center justify-between">
