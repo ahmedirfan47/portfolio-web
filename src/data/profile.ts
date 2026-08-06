@@ -8,14 +8,13 @@ export const profile: Profile = {
   name: 'Ahmed Irfan',
   title: 'AI & Business Development',
   location: 'Lahore, Pakistan',
-  headshot: 'headshot.jpg', // your photo in /public
+  headshot: 'headshot.jpg',
   tagline:
     'BS Artificial Intelligence student at UMT working across AI, business development and project management — turning technical capability into commercial value.',
   typedRoles: [
     'Business Development',
     'Business Management',
     'AI Engineer',
-    'Project Manager',
     'Agentic AI Developer',
     'Data Analyst',
   ],
@@ -33,8 +32,8 @@ export const profile: Profile = {
     { label: 'Certifications', value: 3 },
   ],
   links: {
-    resume: 'resume.pdf', // save your uploaded PDF as public/resume.pdf
-    linkedin: 'https://www.linkedin.com/in/ahmed-irfan',
+    resume: 'resume.pdf',
+    linkedin: 'https://www.linkedin.com/in/ahmed-irfan-ba97212a9',
     github: 'https://github.com/ahmedirfan47',
     email: 'contactahmadirfan66@gmail.com',
     phone: '+92 323 5663592',
@@ -48,9 +47,7 @@ export const lookingFor: LookingFor = {
   roles: [
     'Business Development',
     'Business Management',
-    'Project Management',
     'Business Analyst',
-    'Data Analyst',
     'AI Engineer',
     'Agentic AI Developer',
     'Product Development',
