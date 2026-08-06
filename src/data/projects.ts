@@ -124,6 +124,7 @@ export const projects: Project[] = [
       'Modeling the domain (events → tickets → scans) before building screens kept the multi-role app coherent as it grew.',
     timeline: '2026',
     github: 'https://github.com/ahmedirfan47/mehfil-ticket-booking-website',
+    demo: 'https://mehfil-ticket-booking-website.vercel.app/',
   },
   {
     slug: 'seven-sides',
@@ -183,6 +184,7 @@ export const projects: Project[] = [
       'Investing in a reusable commerce architecture pays off — a new brand storefront becomes largely a theming and content exercise.',
     timeline: '2026',
     github: 'https://github.com/ahmedirfan47/wknd-coffee-website',
+    demo: 'https://wknd-coffee-website.vercel.app/',
   },
   {
     slug: 'pink-pistachio',
@@ -212,63 +214,37 @@ export const projects: Project[] = [
       'A well-factored commerce core lets brand identity live mostly in theming and content, keeping business logic in one place.',
     timeline: '2026',
     github: 'https://github.com/ahmedirfan47/pink-pistachio-website',
+    demo: 'https://pink-pistachio-website.vercel.app/',
   },
   {
     slug: 'crescent-consulting',
-    title: 'BlackMont Consulting — AI-Enhanced Site',
-    categories: ['Web Development', 'AI', 'Freelance Projects'],
+    title: 'Crescent Consulting',
+    categories: ['Web Development', 'AI'],
+    featured: true,
     accent: '#0EA5E9',
     summary:
-      'A premium corporate website for BlackMont Consulting, enhanced with an OpenAI-powered layer for lead engagement — positioning the brand as an enterprise-grade consultancy.',
+      'The website for Crescent Consulting — my own strategy, AI and operations consultancy helping businesses across Pakistan and the GCC turn strategy into measurable results.',
     problem:
-      'A consulting brand targeting enterprises, logistics firms and hospitality needed a site that signals executive-level credibility and captures qualified leads.',
+      'Ambitious businesses across Pakistan and the GCC want consulting that actually gets implemented — not reports that sit on a shelf. Crescent needed a flagship web presence that signals executive-level credibility and captures qualified leads.',
     solution:
-      'A cinematic Next.js marketing site with Framer Motion motion design and validated lead-capture forms, extended with an OpenAI integration to make the consultation/lead experience interactive.',
+      'A cinematic Next.js marketing site with Framer Motion motion design, a structured services-and-industries architecture, an AI-integrated consultation experience, and a detailed lead-capture flow — presenting Crescent’s "strategy meets execution" positioning end to end and deployed on its own domain.',
     features: [
-      'Cinematic hero and executive-grade UI/UX',
-      'Services, industries and case-study sections',
-      'OpenAI-powered lead engagement layer',
-      'Advanced lead-capture forms with validation',
-      'Framer Motion animations and transitions',
-      'SEO-optimized, responsive, Vercel-ready',
+      '15+ specialized services across strategy, technology/AI and operations',
+      'Crescent Growth Framework™ — a four-phase engagement methodology',
+      'Industries served and executive-insights sections',
+      'AI-integrated consultation and lead-engagement flow',
+      'Detailed, validated lead-capture form for qualified enquiries',
+      'Cinematic Framer Motion animations, fully responsive and SEO-optimized',
     ],
     technologies: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Framer Motion', 'OpenAI', 'Zod'],
     architecture:
-      'Next.js + Tailwind marketing architecture with component-driven sections, Framer Motion for orchestration, and an OpenAI API integration powering the interactive consultation experience.',
+      'Component-driven Next.js + Tailwind marketing site with Framer Motion orchestration and validated lead-capture forms, extended with an OpenAI-powered consultation layer and deployed on a custom domain (crescentconsulting.live).',
     challenges:
-      'Balancing heavy motion design and a premium aesthetic against fast load and accessibility, while integrating an AI layer that adds value rather than novelty.',
+      'Balancing a premium, motion-rich aesthetic against fast load and accessibility, while structuring 15+ services and a multi-step consultation flow so the site stays clear and conversion-focused.',
     lessons:
-      'On brand-critical marketing sites, restraint in motion and a genuinely useful AI touch matter more than spectacle.',
+      'For a brand-critical site, restraint in motion and a genuinely useful consultation flow matter more than spectacle — and owning the whole build let me align the product tightly with the business.',
     timeline: '2026',
     github: 'https://github.com/ahmedirfan47/Crescent-Consulting',
-  },
-  {
-    slug: 'consultation-website',
-    title: 'BlackMont Consulting — Corporate Site',
-    categories: ['Web Development', 'Freelance Projects'],
-    accent: '#334155',
-    summary:
-      'The initial premium corporate website for BlackMont Consulting — a luxury, enterprise-focused brand experience built with Next.js and Framer Motion.',
-    problem:
-      'The consultancy needed a first flagship web presence conveying trust and authority to enterprise clients across logistics, hospitality and manufacturing.',
-    solution:
-      'A dark, luxury corporate site with a cinematic hero, service and industry sections and smooth animation, engineered as a fast, SEO-friendly, responsive foundation.',
-    features: [
-      'Dark luxury corporate interface',
-      'Cinematic hero and interactive sections',
-      'Services and industries presentation',
-      'Lead-capture forms with validation',
-      'Framer Motion transitions',
-      'Responsive, SEO-optimized, production-ready',
-    ],
-    technologies: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Framer Motion', 'Zod'],
-    architecture:
-      'Component-based Next.js + Tailwind site with Framer Motion animation and validated forms, structured for future expansion (client portals, dashboards, CRM).',
-    challenges:
-      'Establishing a distinctive luxury visual language while keeping the build lightweight and accessible.',
-    lessons:
-      'A clean, component-driven foundation makes later feature growth — and the AI-enhanced follow-up build — straightforward.',
-    timeline: '2026',
-    github: 'https://github.com/ahmedirfan47/Consultation-Website',
+    demo: 'https://www.crescentconsulting.live/',
   },
 ]
