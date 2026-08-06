@@ -1,0 +1,2 @@
+PLACEHOLDER — replace this file with your real resume as `resume.pdf`
+(then update RESUME_URL in src/data/profile.ts if the filename differs).
