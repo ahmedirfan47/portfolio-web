@@ -8,7 +8,7 @@ export const profile: Profile = {
   name: 'Ahmed Irfan',
   title: 'AI & Business Development',
   location: 'Lahore, Pakistan',
-  headshot: 'headshot-placeholder.svg', // replace with your photo in /public
+  headshot: 'headshot.jpg', // your photo in /public
   tagline:
     'BS Artificial Intelligence student at UMT working across AI, business development and project management — turning technical capability into commercial value.',
   typedRoles: [
