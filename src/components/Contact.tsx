@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { Section } from './Section'
 import { Reveal } from './Reveal'
 import { profile } from '@/data/profile'
-import { Download, Github, Linkedin, Mail, MapPin, Send } from 'lucide-react'
+import { Download, Github, Linkedin, Mail, MapPin, Phone, Send } from 'lucide-react'
 
 export function Contact() {
   const [name, setName] = useState('')
@@ -20,6 +20,7 @@ export function Contact() {
 
   const details = [
     { icon: <Mail size={16} />, label: 'Email', value: profile.links.email, href: `mailto:${profile.links.email}` },
+    { icon: <Phone size={16} />, label: 'Phone', value: profile.links.phone, href: `tel:${profile.links.phone.replace(/\s/g, '')}` },
     { icon: <Linkedin size={16} />, label: 'LinkedIn', value: 'ahmed-irfan', href: profile.links.linkedin },
     { icon: <Github size={16} />, label: 'GitHub', value: 'ahmedirfan47', href: profile.links.github },
     { icon: <MapPin size={16} />, label: 'Location', value: profile.location },
@@ -31,7 +32,7 @@ export function Contact() {
       index="11"
       label="contact"
       title="Let's build something"
-      intro="Open to full-time roles and interesting collaborations. The fastest way to reach me is email."
+      intro="Open to Business Development and Management roles, and interesting collaborations. The fastest way to reach me is email."
     >
       <div className="grid gap-8 lg:grid-cols-[1fr_1fr]">
         <Reveal>

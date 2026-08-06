@@ -20,6 +20,7 @@ export interface Profile {
     linkedin: string
     github: string
     email: string
+    phone: string
   }
   availability: string
 }

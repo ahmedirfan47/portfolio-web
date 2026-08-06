@@ -5,7 +5,7 @@ import { Briefcase } from 'lucide-react'
 
 export function Summary() {
   return (
-    <Section id="summary" index="01" label="professional summary" title="A builder who ships end to end">
+    <Section id="summary" index="01" label="professional summary" title="Technology meets commerce">
       <div className="grid gap-10 lg:grid-cols-[1fr_260px]">
         <div className="space-y-5 text-[1.05rem] leading-relaxed text-muted">
           {profile.summary.map((p, i) => (
@@ -23,8 +23,8 @@ export function Summary() {
             <p className="mt-3 font-display text-lg font-semibold">{profile.availability}</p>
             <p className="mt-2 text-sm text-muted">{profile.title} · {profile.location}</p>
             <div className="mt-5 space-y-2 border-t pt-4 font-mono text-xs text-faint">
-              <div className="flex justify-between"><span>focus</span><span className="text-ink">Applied AI · Automation</span></div>
-              <div className="flex justify-between"><span>stack</span><span className="text-ink">Next.js · Python</span></div>
+              <div className="flex justify-between"><span>focus</span><span className="text-ink">AI · Business Dev</span></div>
+              <div className="flex justify-between"><span>study</span><span className="text-ink">BS AI · UMT</span></div>
               <div className="flex justify-between"><span>source</span><span className="text-ink">github.com/ahmedirfan47</span></div>
             </div>
           </aside>

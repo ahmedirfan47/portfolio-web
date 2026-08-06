@@ -1,28 +1,22 @@
 import type { EducationItem } from '@/types/content'
 
 // ============================================================
-// EDUCATION
-// Grounded: you are a BS Artificial Intelligence student (per your
-// GitHub). ⟨PLACEHOLDER⟩ — add university name, dates and details.
+// EDUCATION — from resume.
 // ============================================================
 
 export const education: EducationItem[] = [
   {
-    school: '⟨Your University⟩',
+    school: 'University of Management and Technology (UMT)',
     degree: 'BS in Artificial Intelligence',
-    duration: '⟨Start year⟩ — ⟨Expected graduation⟩',
-    location: '⟨Location⟩',
+    duration: '2023 — 2027',
+    location: 'Lahore, Pakistan',
     coursework: [
       'Machine Learning',
-      'Data Structures & Algorithms',
       'Deep Learning',
-      'Databases',
-      'Software Engineering',
-      // ⟨PLACEHOLDER⟩ — replace with your actual coursework
+      'Data Structures & Algorithms',
+      'System Design',
+      'Software Construction & Development',
     ],
-    achievements: [
-      '⟨e.g. GPA / Dean’s List / scholarship — add if applicable⟩',
-    ],
-    placeholder: true,
+    achievements: [],
   },
 ]

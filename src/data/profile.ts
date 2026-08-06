@@ -1,66 +1,59 @@
 import type { Profile, LookingFor } from '@/types/content'
 
 // ============================================================
-// PROFILE
-// Grounded from your GitHub (name, "BS Artificial Intelligence
-// student", and the real projects you ship). Fields I could NOT
-// verify from public sources are marked  ⟨PLACEHOLDER⟩ — edit them.
+// PROFILE — populated from Ahmed Irfan's resume.
 // ============================================================
 
 export const profile: Profile = {
   name: 'Ahmed Irfan',
-  title: 'AI Engineer & Builder',
-  // ⟨PLACEHOLDER⟩ — set your city/country
-  location: 'Pakistan · open to remote',
+  title: 'AI & Business Development',
+  location: 'Lahore, Pakistan',
   headshot: 'headshot-placeholder.svg', // replace with your photo in /public
   tagline:
-    'BS Artificial Intelligence student building AI agents, automation systems, and full-stack products end to end.',
+    'BS Artificial Intelligence student at UMT working across AI, business development and project management — turning technical capability into commercial value.',
   typedRoles: [
+    'Business Development',
+    'Business Management',
     'AI Engineer',
-    'AI Product Manager',
+    'Project Manager',
     'Agentic AI Developer',
-    'Automation Engineer',
-    'Prompt Engineer',
-    'Full-Stack Developer',
+    'Data Analyst',
   ],
   intro:
-    'I design and ship real products — from an AI support agent and a futures-trading system to full-stack e-commerce and ticketing platforms. I like taking an idea all the way to something people can actually use.',
+    'I work across AI engineering, business development and project management — turning technical capability into commercial value. From founding a branding enterprise to shipping full-stack products, I like owning ideas from concept to market.',
   summary: [
-    // These paragraphs are grounded in your public work. Refine the wording
-    // and add specifics (GPA, employers, dates) once you review.
-    'I’m Ahmed, a BS Artificial Intelligence student and a hands-on builder. My interest sits at the intersection of applied AI and product engineering: using LLMs and automation to solve concrete problems, then wrapping them in software that’s reliable enough to put in front of real users.',
-    'On the AI and automation side, I’ve built an n8n + OpenAI customer-support agent with conversational memory and automatic logging, and a Python Binance Futures trading system with manual and automated execution, real-time PnL, and fee-aware accounting. Both taught me that the hard part is reliability and guardrails, not the demo.',
-    'On the product side, I ship full-stack applications with Next.js, TypeScript, Prisma/Supabase and Tailwind — including e-commerce storefronts and an event-ticketing platform with authentication, carts, checkout, QR tickets, transactional email and admin dashboards. I care about clean architecture, type safety, and building foundations I can reuse across projects.',
-    // ⟨PLACEHOLDER⟩ — add a sentence on your career goal / the roles you want.
-    'My goal is to grow as an AI engineer / AI product builder on a team where I can own features end to end, keep learning from strong engineers, and put agentic and automation systems into production.',
+    "I'm Ahmed Irfan, an AI engineer and business development professional working at the intersection of technology and commerce. I pair a technical foundation in machine learning, agentic AI and full-stack development with hands-on command of client acquisition, market research and operations — built by founding and running my own branding enterprise and advancing entrepreneurship initiatives at a national incubation center.",
+    "What I enjoy most is translating complex technical capability into commercial value: spotting the opportunity, building the solution, and taking it to market. Whether I'm shipping a full-stack product or negotiating with vendors and clients, I like owning the path from idea to a measurable outcome.",
+    "I'm looking for roles in Business Development and Business Management. Beyond execution, I bring strategic planning perspectives and ideas that I believe can contribute to real business growth and long-term success — combining analytical rigor with entrepreneurial drive.",
   ],
   stats: [
     { label: 'Public projects', value: 8 },
     { label: 'Full-stack apps shipped', value: 6 },
-    { label: 'AI & automation systems', value: 3 },
-    { label: 'Domains covered', value: 5 },
+    { label: 'Professional roles', value: 3 },
+    { label: 'Certifications', value: 3 },
   ],
   links: {
-    resume: 'resume.pdf', // ⟨PLACEHOLDER⟩ — drop resume.pdf into /public
-    linkedin: 'https://www.linkedin.com/in/ahmed-irfan-ba97212a9',
+    resume: 'resume.pdf', // save your uploaded PDF as public/resume.pdf
+    linkedin: 'https://www.linkedin.com/in/ahmed-irfan',
     github: 'https://github.com/ahmedirfan47',
-    email: 'you@example.com', // ⟨PLACEHOLDER⟩ — your contact email
+    email: 'contactahmadirfan66@gmail.com',
+    phone: '+92 323 5663592',
   },
-  availability: 'Open to full-time opportunities',
+  availability: 'Open to Business Development & Management roles',
 }
 
 export const lookingFor: LookingFor = {
   statement:
-    'Roles where I can build and ship applied-AI and automation products end to end. Open to full-time opportunities.',
+    'Roles in Business Development and Business Management where I can pair analytical rigor with entrepreneurial execution to drive measurable growth. I also bring strategic planning ideas aimed at long-term business success.',
   roles: [
-    'AI Product Manager',
-    'AI Engineer',
-    'Agentic AI Developer',
-    'Automation Engineer',
-    'Business Analyst',
-    'Data Analyst',
     'Business Development',
     'Business Management',
-    'Prompt Engineer',
+    'Project Management',
+    'Business Analyst',
+    'Data Analyst',
+    'AI Engineer',
+    'Agentic AI Developer',
+    'Product Development',
+    'Operations Management',
   ],
 }

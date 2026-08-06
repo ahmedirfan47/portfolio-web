@@ -4,11 +4,12 @@ import { PlaceholderTag } from './PlaceholderTag'
 import { BadgeCheck, ExternalLink } from 'lucide-react'
 import type { Certification } from '@/types/content'
 
-// Your certificates live here now. Replace these with your real ones.
+// Your certificates. The resume listed no issue dates or links —
+// replace the "—" dates and the "#" urls with real values when you have them.
 const certifications: Certification[] = [
-  { title: 'Certificate title', organization: 'Issuing organization', issued: 'Month Year', credentialId: 'ID', url: '#', placeholder: true },
-  { title: 'Certificate title', organization: 'Issuing organization', issued: 'Month Year', credentialId: 'ID', url: '#', placeholder: true },
-  { title: 'Certificate title', organization: 'Issuing organization', issued: 'Month Year', url: '#', placeholder: true },
+  { title: 'Discover Data Analysis', organization: 'Microsoft', issued: '—', url: '#' },
+  { title: 'Data Science and Analytics', organization: 'HP LIFE', issued: '—', url: '#' },
+  { title: 'Google Analytics', organization: 'Google', issued: '—', url: '#' },
 ]
 
 export function Certifications() {

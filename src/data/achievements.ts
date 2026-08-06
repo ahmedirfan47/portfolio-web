@@ -1,17 +1,28 @@
 import type { Achievement } from '@/types/content'
 
 // ============================================================
-// ACHIEVEMENTS
-// ⟨PLACEHOLDER⟩ — awards, competitions, leadership, workshops,
-// conferences, volunteering & community. Add your real entries;
-// remove `placeholder: true` as you fill each one in.
+// ACHIEVEMENTS & AFFILIATIONS — from resume.
 // ============================================================
 
 export const achievements: Achievement[] = [
-  { type: 'Community', title: 'Open-source portfolio of 8 public projects', detail: 'Consistently shipping AI, automation and full-stack work in public on GitHub.', },
-  { type: 'Award', title: '⟨Award name⟩', detail: '⟨What it was for and when⟩', placeholder: true },
-  { type: 'Competition', title: '⟨Hackathon / competition⟩', detail: '⟨Placement / project⟩', placeholder: true },
-  { type: 'Leadership', title: '⟨Leadership role⟩', detail: '⟨Society / team you led⟩', placeholder: true },
-  { type: 'Workshop', title: '⟨Workshop⟩', detail: '⟨Topic and organizer⟩', placeholder: true },
-  { type: 'Volunteer', title: '⟨Volunteer work⟩', detail: '⟨Organization and contribution⟩', placeholder: true },
+  {
+    type: 'Community',
+    title: 'IEEE Member',
+    detail: 'Member of IEEE since April 2026.',
+  },
+  {
+    type: 'Leadership',
+    title: 'Student Ambassador — National Incubation Center',
+    detail: "Driving outreach and entrepreneurship initiatives at Pakistan's national startup incubator.",
+  },
+  {
+    type: 'Leadership',
+    title: 'Founder — Al-Bahr Industries',
+    detail: 'Founded and ran a packaging & branding enterprise serving FMCG brands and cafes (2024–2026).',
+  },
+  {
+    type: 'Community',
+    title: 'Open-source portfolio of 8 public projects',
+    detail: 'Shipping AI, automation and full-stack work in public on GitHub.',
+  },
 ]

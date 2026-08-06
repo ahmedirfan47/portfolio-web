@@ -1,10 +1,9 @@
 import type { Project } from '@/types/content'
 
 // ============================================================
-// PROJECTS — sourced from github.com/ahmedirfan47 (public repos).
-// Details were derived from each repo's README, package.json and
-// route/source structure. Add a live `demo` URL per project as you
-// deploy them. To add a new project, append an object below.
+// PROJECTS — GitHub repos (github.com/ahmedirfan47) plus the
+// MetaTrader 5 trading system from Ahmed's resume. To add a new
+// project, append an object below.
 // ============================================================
 
 export const projects: Project[] = [
@@ -67,6 +66,34 @@ export const projects: Project[] = [
       'Risk management and cost transparency matter more than clever signals; building the accounting layer first makes every later strategy trustworthy.',
     timeline: '2026',
     github: 'https://github.com/ahmedirfan47/binance-futures-trading-bot',
+  },
+  {
+    slug: 'algorithmic-trading-system',
+    title: 'Algorithmic Trading System',
+    categories: ['Automation', 'Data Analysis', 'Personal Projects'],
+    accent: '#EAB308',
+    summary:
+      'A data-driven algorithmic trading system for XAU/USD and EUR/USD on MetaTrader 5, built around a rigorous backtesting and statistical-validation engine.',
+    problem:
+      'Discretionary trading decisions are hard to evaluate objectively. Knowing whether a strategy actually has an edge — rather than getting lucky on a lucky run — requires disciplined backtesting and statistical validation before any capital is committed.',
+    solution:
+      'A Python system integrated with MetaTrader 5 that runs strategies against historical XAU/USD and EUR/USD data, then subjects the results to statistical validation and quantitative performance analysis, so only strategies with a measurable edge move forward.',
+    features: [
+      'Strategy backtesting over historical XAU/USD and EUR/USD data',
+      'Statistical validation engine to test whether an edge is real',
+      'Quantitative performance metrics for strategy evaluation',
+      'Risk-management analysis built into the workflow',
+      'MetaTrader 5 integration for market data and execution',
+      'Data-driven decisions over discretionary guesswork',
+    ],
+    technologies: ['Python', 'MetaTrader 5', 'Backtesting', 'Statistical Analysis', 'Quantitative Analysis'],
+    architecture:
+      'Historical market data (MetaTrader 5) → strategy engine → backtesting loop → statistical validation & performance analysis → risk evaluation. Python drives the analysis and connects to the MetaTrader 5 terminal.',
+    challenges:
+      'Separating a genuine edge from noise required careful statistical validation, and modelling realistic performance meant accounting for risk and market conditions rather than optimising for a single flattering backtest.',
+    lessons:
+      'A strategy is only as trustworthy as its validation — building the backtesting and statistics layer first keeps every later decision grounded in evidence rather than hope.',
+    timeline: '2026',
   },
   {
     slug: 'mehfil-ticket-booking',
